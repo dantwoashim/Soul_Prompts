@@ -5,8 +5,6 @@ node_modules
 .env
 
 .vercel
-.codex-preview*.log
-.codex-screens/
 .playwright-cli/
 test-results/
 output/
