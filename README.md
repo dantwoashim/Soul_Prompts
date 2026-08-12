@@ -4,11 +4,9 @@ SoulPrompts is a SvelteKit application for publishing a curated character archiv
 
 The public site handles discovery, character pages, membership access, legal pages, and lightweight onboarding. The dashboard handles drafts, publishing, Patreon gating, site copy, featured collections, and release history. Private releases stay server-side until they are meant to be seen.
 
-## Portfolio docs
-
-- [Case study](docs/CASE_STUDY.md)
-- [Security policy](SECURITY.md)
-- [Contributing](CONTRIBUTING.md)
+[Case study](docs/CASE_STUDY.md) |
+[Security](SECURITY.md) |
+[Contributing](CONTRIBUTING.md)
 
 ## What is in the repo
 
@@ -115,3 +113,13 @@ scripts/
 - The dashboard is cookie-authenticated and meant for a single owner account.
 - The in-memory CMS fallback is useful for local work, but production should use Postgres.
 - Keep public copy polished. This repository is the product surface as much as it is the codebase.
+
+## Status
+
+The application and owner dashboard are implemented and build as one SvelteKit
+service. A production deployment still depends on real CMS storage, owner
+credentials, membership destinations, and deployment-specific analytics values.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
