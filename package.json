@@ -37,5 +37,10 @@
     "@sveltejs/adapter-vercel": "^6.3.3",
     "postgres": "^3.4.8",
     "zod": "^4.3.6"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    }
   }
 }
